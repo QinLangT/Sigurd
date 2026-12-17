@@ -29,7 +29,7 @@ Reference_Implementation/
   It keeps the same template-facing API shape as Sigurd-256, but uses:
   - `M=5676`, `K=3230`, `M_K=2446`
   - degree-32 extension-field arithmetic over `F_(2^16)`
-  - selected parameters `1/R=16`, `opennum=256`, `total_groups=8`, `group_size=2478`
+  - selected parameters `1/R=16`, `opennum=256`, `total_groups=8`, `group_size=2480`
   - `ALGORITHM_INSTANCE = Sigurd512_REF`
   - dedicated KAT output `KAT_SIG_Sigurd512_REF.txt`
 
